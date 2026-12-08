@@ -1,16 +1,1 @@
-vendor/
-composer.lock.bak
-.env
-.env.local
-.env.production
-.env.staging
-.env.dev
-*.log
-*.tmp
-.phpunit.result.cache
-phpunit.xml.dist.bak
-.idea/
-.vscode/
-*.swp
-*.swo
-.DS_Store
+data.sqlite
